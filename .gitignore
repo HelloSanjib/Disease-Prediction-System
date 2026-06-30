@@ -1,4 +1,25 @@
+# Virtual environment
 .venv/
+venv/
+ENV/
+
+# Python cache and bytecode
 __pycache__/
 *.pyc
+*.pyo
+*.pyd
+
+# Logs and databases
 *.log
+*.sqlite
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+
+# Environment secrets
+.env
